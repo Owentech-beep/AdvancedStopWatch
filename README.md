@@ -1,55 +1,35 @@
-⏱️ Advanced Stopwatch
+# Advanced Stopwatch
 
-An advanced stopwatch application built in Java that provides accurate time tracking with an intuitive interface. This project was developed to strengthen my Java programming skills and demonstrate object-oriented programming concepts.
+A desktop stopwatch with lap times, written in Java with Swing. An early project for practising object-oriented programming and event handling.
 
-🚀 Features
+<img src=".github/screenshot.png" alt="The stopwatch with three laps recorded" width="380">
 
-* Start, stop, and reset the stopwatch
-* Pause and resume timing
-* Lap time recording
-* Accurate millisecond timing
-* User-friendly interface
-* Efficient and responsive performance
+## What it does
 
-🛠️ Technologies Used
+- Start, stop, continue and reset
+- Shows hours, minutes, seconds and milliseconds
+- Records laps in a scrolling list
 
-* Java
-* Java Swing (if GUI) / Java Console (if console-based)
-* Object-Oriented Programming (OOP)
+## How it works
 
+A Swing `Timer` refreshes the display every 10 milliseconds. The elapsed time is always worked out from the system clock rather than by counting ticks, so a slow refresh never makes the stopwatch drift.
 
+## Run it
 
-▶️How to run
+You need Java 11 or newer.
 
+```bash
+git clone https://github.com/Owentech-beep/AdvancedStopWatch.git
+cd AdvancedStopWatch
+java src/AdvancedStopWatch.java
+```
 
-1. Clone the repository:
+## Ideas for later
 
-git clone https://github.com/yourusername/AdvancedStopwatch.git
+Countdown timer, exporting laps, keyboard shortcuts and a dark theme.
 
-2. Open the project in your preferred Java IDE.
-3. Compile and run the Main.java file.
+Released under the MIT License.
 
-🎯 Purpose
+---
 
-This project was created to improve my understanding of Java programming by building a practical desktop application. It demonstrates concepts such as classes, methods, event handling, and time management.
-
-🔮 Future Improvements
-
-* Dark mode
-* Export lap times to a file
-* Countdown timer
-* Alarm functionality
-* Custom themes
-* Keyboard shortcuts
-
-👨‍💻 Author
-
-Owen Makhuwila
-
-Computer Science Student | Java Developer | Forex Trader
-
-Passionate about building practical software solutions while continuously improving my programming skills.
-
-📄 License
-
-This project is licensed under the MIT License.
+Built by **[Owen Makhuwila](https://github.com/Owentech-beep)** · [Portfolio](https://owentech-official-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/owen-makhuwila-3772a5428/)
